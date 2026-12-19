@@ -46,27 +46,18 @@
       box-shadow: 0 0 25px -5px rgba(0, 240, 255, 0.15);
     }
   </style>
-  <!-- Optional, privacy-friendly website analytics. Set the verified site code to enable. -->
+  <!-- Cloudflare Web Analytics (honor browser privacy preferences) -->
   <script>
     (() => {
-      const siteCode = ''; // GoatCounter site code; leave blank until account is verified.
-      if (!/^[a-z0-9][a-z0-9-]*$/i.test(siteCode)) return;
       if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
-      window.goatcounter = {
-        path: () => location.pathname,
-        referrer: () => {
-          try { return document.referrer ? new URL(document.referrer).origin : ''; }
-          catch { return ''; }
-        }
-      };
-      const script = document.createElement('script');
-      script.async = true;
-      script.src = 'https://gc.zgo.at/count.js';
-      script.setAttribute('data-goatcounter', `https://${siteCode}.goatcounter.com/count`);
-      script.referrerPolicy = 'no-referrer';
-      document.head.appendChild(script);
+      const beacon = document.createElement('script');
+      beacon.type = 'module';
+      beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+      beacon.setAttribute('data-cf-beacon', JSON.stringify({ token: '337955860a4e4a468d20e688e85965fe' }));
+      document.head.appendChild(beacon);
     })();
   </script>
+  <!-- End Cloudflare Web Analytics -->
 </head>
 <body class="selection:bg-cyber-accent selection:text-black">
 
@@ -560,7 +551,7 @@
     <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div>
         <div>© 2026 Akash Saraswat. All rights reserved.</div>
-        <p class="mt-1">Privacy: optional cookie-free <a class="underline hover:text-cyber-accent" href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener noreferrer">GoatCounter analytics</a> measures site traffic without identifying visitors; currently disabled.</p>
+        <p class="mt-1">Privacy: <a class="underline hover:text-cyber-accent" href="https://developers.cloudflare.com/web-analytics/about/" target="_blank" rel="noopener noreferrer">Cloudflare Web Analytics</a> measures aggregate site traffic and performance without identifying individual visitors.</p>
       </div>
       <div class="flex items-center space-x-5">
         <a href="mailto:sarswat4708@gmail.com?subject=Cybersecurity%20Opportunity%20for%20Akash%20Saraswat&body=Hi%20Akash%2C%0A%0AI%20would%20like%20to%20connect%20with%20you.%0A%0ARegards%2C" class="hover:text-cyber-accent transition">Email</a>
