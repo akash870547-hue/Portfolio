@@ -1,0 +1,6 @@
+ID,Asset,Risk,Likelihood,Impact,InherentScore,Rating,ProposedTreatment,Owner,TargetDays,EvidenceRequired,Status
+R01,Customer database,Excessive access privileges,4,5,20,Critical,Enforce least privilege and periodic access review,IT Security,14,Access review report,Open
+R02,Support tickets,Personal data retained unnecessarily,3,4,12,High,Define retention and verify deletion,Support Lead,30,Retention schedule and deletion test,Open
+R03,Cloud processor,Unclear vendor security obligations,3,4,12,High,Review processor contract and security evidence,Procurement,30,Approved contract and vendor assessment,Open
+R04,Order portal,Incomplete privacy notice,3,3,9,Medium,Review and test notice and consent workflow,Privacy Lead,21,Notice version and consent record,Open
+R05,Incident workflow,Delayed breach escalation,3,5,15,High,Run tabletop and establish escalation tree,Security Lead,14,Tabletop record and escalation matrix,Open
