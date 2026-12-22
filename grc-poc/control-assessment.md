@@ -20,4 +20,4 @@ Fictional e-commerce scenario. Control status is assumed, not independently veri
 ## Evidence log template
 Control ID | Evidence ID | Description | Owner | Collection date | Reviewer | Result | Exception | Retest date
 
-The demo's readiness percentage counts controls marked implemented only; partial controls are not counted. It is not a compliance score. Refer to the official sources and commencement note in [README](README.md).
+Refer to the official sources and commencement note in [README](README.md).
