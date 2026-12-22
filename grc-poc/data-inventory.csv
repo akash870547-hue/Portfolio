@@ -1,0 +1,5 @@
+ID,Process,DataCategories,Purpose,Owner,Storage,Processor,RetentionAssumption,ReviewEvidence
+D01,Customer registration,Name and email,Account administration,Product Lead,Account database,Cloud hosting vendor,Account lifecycle plus documented legal needs,Data flow and deletion test
+D02,Order fulfillment,Name and delivery address,Fulfill orders,Operations,Order system,Delivery vendor,Document contractual and legal retention needs,Vendor agreement and retention schedule
+D03,Customer support,Contact and ticket content,Resolve queries,Support Lead,Ticketing system,Support vendor,Define and approve retention period,Ticket export and deletion evidence
+D04,Security monitoring,Account identifiers and access events,Detect suspicious activity,Security Lead,Log platform,Cloud hosting vendor,Define proportionate retention,Log policy and access review
